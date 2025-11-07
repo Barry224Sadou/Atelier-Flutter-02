@@ -13,9 +13,29 @@ class MainApp extends StatelessWidget {
       home: Scaffold(
         body: Center(
           child: Column(
-            children: [
+            children:[
               Text('Hello, World!'),
               Text('Welcome to Flutter.'),
+            Stack(
+              alignment: Alignment.topRight,
+              children: [
+                Container(
+                  width: 200,
+                  height: 200,
+                  color: const Color.fromARGB(42, 33, 243, 243),
+                ),
+                Icon( 
+                  Icons.star,
+                  size: 50,
+                  color: Colors.yellow,
+                ),
+                Text(
+                  "Superposé!",
+                  style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
+                ),
+              ],
+                ),
+                
             Container(
               margin:EdgeInsets.all(20),  
               padding: EdgeInsets.all(16),
@@ -28,8 +48,9 @@ class MainApp extends StatelessWidget {
                 style: TextStyle(color: Color.fromARGB(255, 255, 255, 255), fontSize: 16),
               ),
             ),
-              
-            ],
+            
+            ]   
+            
           ),
         ),
       ),
