@@ -16,6 +16,16 @@ class MainApp extends StatelessWidget {
             children:[
               Text('Hello, World!'),
               Text('Welcome to Flutter.'),
+              Row(
+              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+              crossAxisAlignment: CrossAxisAlignment.center,
+              children: [
+                Icon(Icons.home, color: Colors.blue, size: 30),
+                Icon(Icons.star, color: Colors.red, size: 30),
+                Icon(Icons.settings, color: Colors.green, size: 30),
+                Icon(Icons.person, color: Colors.orange, size: 30),
+              ],
+            ),
             Stack(
               alignment: Alignment.topRight,
               children: [
